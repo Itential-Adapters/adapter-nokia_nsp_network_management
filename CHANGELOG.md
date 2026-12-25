@@ -1,4 +1,12 @@
 
+## 1.0.14 [12-25-2026]
+
+* Changes made at 2026.12.23_13:33PM
+
+See merge request itentialopensource/adapters/adapter-nokia_nsp_network_management!55
+
+---
+
 ## 1.0.13 [11-04-2026]
 
 * Changes made at 2026.10.30_09:42AM
